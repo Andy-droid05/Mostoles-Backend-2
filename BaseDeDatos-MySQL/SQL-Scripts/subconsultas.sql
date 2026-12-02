@@ -301,6 +301,8 @@ WHERE EXISTS (
      WHERE cities_stores.store_type = stores.store_type 
 );
 
+
+
 -- Consultas auxiliares
 table fabricante;
 table producto;
