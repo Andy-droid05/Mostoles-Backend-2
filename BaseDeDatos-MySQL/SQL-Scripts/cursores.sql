@@ -102,6 +102,8 @@ BEGIN
 		else 
             insert into test_cursores.t3 values (a,c);
         end if;
+        
+        set edad = 
     end loop read_loop;
     
     close cur1;
